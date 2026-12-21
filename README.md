@@ -7,6 +7,9 @@ Give it a Google Maps link and the owner's email. [blasa](https://blasa.shop) re
 - **Endpoint:** `https://blasa.shop/mcp` (Streamable HTTP, no authentication, no API key)
 - **Official MCP Registry name:** `shop.blasa/blasa`
 - **Docs:** https://blasa.shop/ai-agents/
+- **Glama listing:** https://glama.ai/mcp/connectors/shop.blasa/blasa (browse the tools and try the server in the browser)
+
+[![blasa MCP connector](https://glama.ai/mcp/connectors/shop.blasa/blasa/badges/score.svg)](https://glama.ai/mcp/connectors/shop.blasa/blasa)
 
 This repository holds the documentation and the registry manifest (`server.json`). The server itself is hosted; there is nothing to install or run.
 
