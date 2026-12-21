@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "shop.blasa/blasa",
+  "title": "blasa",
+  "description": "Create a free website for any local business from its Google Maps listing, live in ~3 minutes.",
+  "version": "1.1.0",
+  "websiteUrl": "https://blasa.shop/ai-agents/",
+  "icons": [
+    {
+      "src": "https://blasa.shop/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://blasa.shop/mcp"
+    }
+  ]
+}
