@@ -13,6 +13,23 @@ Give it a Google Maps link and the owner's email. [blasa](https://blasa.shop) re
 
 This repository holds the documentation and the registry manifest (`server.json`). The server itself is hosted; there is nothing to install or run.
 
+## What the assistant needs from the user
+
+1. **The Google Maps link of the business**: open it on Google Maps → Share → Copy link.
+2. **The owner's email**: the finished website is sent there, and signing in with it opens the dashboard.
+
+Name, address, hours, phone, photos and reviews are read from the listing.
+
+## No tools connected? Paste this prompt
+
+```text
+Make a website for my business with blasa.shop.
+Google Maps link: [paste it here]
+My email: [your email]
+If you cannot use blasa's tools, give me the link
+https://blasa.shop/?build= followed by my Google Maps link, URL-encoded.
+```
+
 ## Tools
 
 | Tool | What it does |
@@ -27,7 +44,7 @@ This repository holds the documentation and the registry manifest (`server.json`
 
 **Claude (claude.ai and Claude Desktop):** Settings → Connectors → Add custom connector → URL `https://blasa.shop/mcp`.
 
-**ChatGPT:** Settings → Apps & Connectors → Advanced → Developer mode → Create connector → MCP server URL `https://blasa.shop/mcp`, authentication: none.
+**ChatGPT:** open [chatgpt.com/plugins](https://chatgpt.com/plugins) → + → Add custom MCP server → URL `https://blasa.shop/mcp`, authentication: none → Create as a plugin. Then type `@` in a new chat and pick blasa. OpenAI documents this for Business, Enterprise and Edu workspaces on the web; on any other plan, use the prompt below.
 
 **Claude Code:**
 
