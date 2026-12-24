@@ -17,6 +17,7 @@ This repository holds the documentation and the registry manifest (`server.json`
 
 1. **The Google Maps link of the business**: open it on Google Maps → Share → Copy link.
 2. **The owner's email**: the finished website is sent there, and signing in with it opens the dashboard.
+3. **Details about the business** (optional): services, specialties, languages spoken. blasa adds the services and practical facts it finds there to the website.
 
 Name, address, hours, phone, photos and reviews are read from the listing.
 
@@ -34,7 +35,7 @@ https://blasa.shop/?build= followed by my Google Maps link, URL-encoded.
 
 | Tool | What it does |
 |---|---|
-| `create_website` | `business` (the Google Maps link of the business) and `owner_email`, both required. Starts the build and returns a `site_id`. The owner gets the link by email and claims the site by signing in with that address. One website per owner email per day. |
+| `create_website` | `business` (the Google Maps link of the business) and `owner_email`, both required. Optional `details`: facts Google Maps doesn't show. Starts the build and returns a `site_id`. The owner gets the link by email and claims the site by signing in with that address. One website per owner email per day. |
 | `website_status` | `site_id` → building (progress %), live (URL) or failed (reason). |
 | `find_site` | Search live blasa websites by name, city or type, for example "pizza Rome" or "barber Dublin". |
 | `upgrade_to_pro` | Returns the checkout link for the paid plan. The owner signs in and pays; the agent never handles payment. |
